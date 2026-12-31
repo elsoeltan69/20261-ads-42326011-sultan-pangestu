@@ -1,3 +1,4 @@
+// tugas 1
 export default function Page() {
     const panjang: number = 69;
     const lebar: number = 77;
